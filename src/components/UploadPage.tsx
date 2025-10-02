@@ -1,3 +1,5 @@
+import { Upload } from './Upload'
+
 export default function UploadPage() {
-  return <div>Upload Page</div>
+  return <Upload />
 }
