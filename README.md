@@ -2,11 +2,13 @@ Welcome to your new TanStack app!
 
 # Getting Started
 
+Routes that are used for the data exploration are /, /upload, and /data. / uses the same component as /upload. When we upload a file, we go straight to data if there are no errors.
+
 To run this application:
 
 ```bash
 npm install
-npm run start
+npm run dev
 ```
 
 # Building For Production

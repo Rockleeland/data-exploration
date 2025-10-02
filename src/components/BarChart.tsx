@@ -55,13 +55,14 @@ export const BarChart = ({ data }: { data: any }) => {
   }
 
   return (
-    <div style={{ width: '100%', height: '400px' }}>
+    <div style={{ width: '100%', height: '400px', position: 'relative' }}>
       <ResponsiveContainer width="100%" height="100%">
         <RechartsBarChart data={flattenedData}>
           <CartesianGrid strokeDasharray="3 3" />
           <XAxis dataKey={xAxisKey} />
           <YAxis />
-          <Tooltip />
+          {/* this is needed for zindex because UI looked weird without it */}
+          <Tooltip wrapperStyle={{ zIndex: 9999 }} />
           <Legend />
           {barKeys.map((key, index) => (
             <Bar key={key} dataKey={key} fill={colors[index % colors.length]} />
